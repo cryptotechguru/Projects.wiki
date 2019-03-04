@@ -17,7 +17,7 @@ The UI will present similar to a smart-phone with a desktop of icons for each se
 
 ## GateKeeper
 
-The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security and usability](TBD).
+The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security and usability]().
 
 A typical implementation of the GateKeeper will run an instance of [nginx](https://www.nginx.com/), a high-performance load-balancer, web-server, and reverse-proxy. The GateKeeper may include an instance of [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) if the Castle is running on a [Kubernetes](https://kubernetes.io/) cluster.
 
@@ -26,6 +26,21 @@ A typical implementation of the GateKeeper will run an instance of [nginx](https
 The KeyMaster is responsible for storing all your private keys and passwords in a highly secure digital [vault](https://www.vaultproject.io/index.html) and integrating with other services, enabling varying levels of access to those secrets. 
 
 The UX will appear as a skeptical Bayesian agent that trusts the user only to the extent of the information provided. For example if you wish to acquire read-only access the NextCloud service or to login to facebook through the AlterEgo social mediator you may request a link sent to your email address. Access to your email gives the KeyMaster a (say) 60% confidence level that you are who you claim to be. To get access to your email may require more evidence such as logging in from a known IP address which might give the KeyMaster a (say) 85% confidence. To spend Bitcoin from your full node wallet running the Castle may require even more evidence such as co-signing the transaction with a [hardware key](TBD) or [Casa Node](TBD) which gives the KeyMaster a (say) 99% confidence you are properly authenticated.
+
+## Compository
+
+## Meridion
+
+## OCEAN
+
+## ExoCortex
+
+## NextCloud
+
+Installing the [NextCloud]() service will provide a self-sovereign version of [DropBox](https://www.dropbox.com).
+Additionally it may be integrated with the GateKeeper so that shared links may require configurable authentication and authorization from other Castles.
+
+## AlterEgo
 
 # Related Projects
 
