@@ -37,7 +37,7 @@ The Compository will come initialized with all the source code for a new Castle.
 
 ## Meridion
 
-The Meridion service implements a UI to any number of [[Nomicon]] games. Each game will store a local version in the Compoistory and integrate with an equity-enabled blockchain (such as [[OCEAN]]) through an adapter to manage ownership of game assets and archive records for posterity.  
+The Meridion service implements a UI to any number of [[Nomicon]] games. Each game will store a local version in the Compository and integrate with an equity-enabled blockchain (such as [[OCEAN]]) through an adapter to manage ownership of game assets and archive records for posterity.  
 
 The Compository will contain an initial Nomicon to govern the self-sovereign Castle.
 
