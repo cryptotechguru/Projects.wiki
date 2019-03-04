@@ -29,6 +29,12 @@ The UX will appear as a skeptical Bayesian agent that trusts the user only to th
 
 ## Compository
 
+The Compository is a structured hierarchy of git repositories. Each repo may contain other repos via the [git-subrepo](https://github.com/ingydotnet/git-subrepo) extension, hence a composite repository or "compository".
+
+The Compository service will run an instance of [Gitlab](https://www.gitlab.com) (free) or [Github Enterprise](https://enterprise.github.com/) (commercial) in the container along with any number of integrated git functions. A git function is a service (also installed as a container) that is triggered by a [git hook](https://githooks.com/). It takes a git repo as input and generates another git repo as output. Typical git functions include static web site generators such as [Jekyll]() and [Gatsby](), and continuous integration services such as [Jenkins](). 
+
+The Compository will come initialized with all the source code for a new Castle along with an initial [Nomicon game]() to govern the self-sovereign Castle.
+
 ## Meridion
 
 ## OCEAN
