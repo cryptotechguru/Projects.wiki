@@ -23,7 +23,9 @@ A typical implementation of the GateKeeper will run an instance of [nginx](https
 
 ## KeyMaster
 
+The KeyMaster is responsible for storing all your private keys and passwords in a highly secure digital [vault](https://www.vaultproject.io/index.html) and integrating with other services, enabling varying levels of access to those secrets. 
 
+The UX will appear as a skeptical Bayesian agent that trusts the user only to the extent of the information provided. For example if you wish to acquire read-only access the NextCloud service or to login to facebook through the AlterEgo social mediator you may request a link sent to your email address. Access to your email gives the KeyMaster a (say) 60% confidence level that you are who you claim to be. To get access to your email may require more evidence such as logging in from a known IP address which might give the KeyMaster a (say) 85% confidence. To spend Bitcoin from your full node wallet running the Castle may require even more evidence such as co-signing the transaction with a [hardware key](TBD) or [Casa Node](TBD) which gives the KeyMaster a (say) 99% confidence you are properly authenticated.
 
 # Related Projects
 
