@@ -17,6 +17,10 @@ The UI will present similar to a smart-phone with a desktop of icons for each se
 
 ## GateKeeper
 
+The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security and usability](TBD).
+
+A typical implementation of the GateKeeper will run an instance of [nginx](https://www.nginx.com/), a high-performance load-balancer, web-server, and reverse-proxy.
+
 ## KeyMaster
 
 
