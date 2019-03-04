@@ -17,7 +17,7 @@ The UI will present similar to a smart-phone with a desktop of icons for each se
 
 ## GateKeeper
 
-The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security and usability]().
+The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security vs usability]().
 
 A typical implementation of the GateKeeper will run an instance of [nginx](https://www.nginx.com/), a high-performance load-balancer, web-server, and reverse-proxy. The GateKeeper may include an instance of [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) if the Castle is running on a [Kubernetes](https://kubernetes.io/) cluster.
 
@@ -37,15 +37,23 @@ The Compository will come initialized with all the source code for a new Castle.
 
 ## Meridion
 
-The Meridion service implements a UI to any number of [Nomicon games](). Each game will store a local version in the Compoistory and integrate with an equity-enabled blockchain (such as OCEAN) through an adapter to manage ownership of game assets and archive records for posterity.  
+The Meridion service implements a UI to any number of [Nomicon games](). Each game will store a local version in the Compoistory and integrate with an equity-enabled blockchain (such as [[OCEAN]]) through an adapter to manage ownership of game assets and archive records for posterity.  
 
 The Compository will contain an initial Nomicon to govern the self-sovereign Castle.
 
 ## OCEAN
 
-OCEAN is an equity-enabled blockchain forked from Equibit. 
+[[OCEAN]] is an equity-enabled blockchain forked from Equibit. 
+
+## Blockchain nodes
+
+Containers to run full nodes such as [Bitcoin](TBD), [Ethereum](TBD), [OmniLayer](TBD) and [RavenCoin](TBD) will be easy to install and integrate with the KeyMaster which will act as a multi-currency wallet for all. 
 
 ## ExoCortex
+
+The ExoCortex service will store and organize all your private notes, like a self-sovereign version of [Evernote](https://www.evernote.com). It may be optionally connected to Evernote (or [Google Keep]() or [Microsoft OneNote]() or related services through custom adapters) for import, backup and sync operations so you can continue using whatever UI is most convenient.  
+
+Future versions of ExoCortex may include an AI that has direct access to your notes. Your AI agent can increasingly behave like you to external observers as the technology progresses.
 
 ## NextCloud
 
