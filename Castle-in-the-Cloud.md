@@ -33,11 +33,17 @@ The Compository is a structured hierarchy of git repositories. Each repo may con
 
 The Compository service will run an instance of [Gitlab](https://www.gitlab.com) (free) or [Github Enterprise](https://enterprise.github.com/) (commercial) in the container along with any number of integrated git functions. A git function is a service (also installed as a container) that is triggered by a [git hook](https://githooks.com/). It takes a git repo as input and generates another git repo as output. Typical git functions include static web site generators such as [Jekyll]() and [Gatsby](), and continuous integration services such as [Jenkins](). 
 
-The Compository will come initialized with all the source code for a new Castle along with an initial [Nomicon game]() to govern the self-sovereign Castle.
+The Compository will come initialized with all the source code for a new Castle.
 
 ## Meridion
 
+The Meridion service implements a UI to any number of [Nomicon games](). Each game will store a local version in the Compoistory and integrate with an equity-enabled blockchain (such as OCEAN) through an adapter to manage ownership of game assets and archive records for posterity.  
+
+The Compository will contain an initial Nomicon to govern the self-sovereign Castle.
+
 ## OCEAN
+
+OCEAN is an equity-enabled blockchain forked from Equibit. 
 
 ## ExoCortex
 
