@@ -17,7 +17,7 @@ The UI will present similar to a smart-phone with a desktop of icons for each se
 
 ## GateKeeper
 
-The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security vs usability]().
+The GateKeeper is a reverse proxy service that mediates all external access to the other services running in the Castle. All requests for information or control of anything running in the Castle is authenticated, authorized, validated, routed and logged by the GateKeeper ensuring a specified trade-off between [security vs usability](Security-vs-Usability).
 
 A typical implementation of the GateKeeper will run an instance of [nginx](https://www.nginx.com/), a high-performance load-balancer, web-server, and reverse-proxy. The GateKeeper may include an instance of [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) if the Castle is running on a [Kubernetes](https://kubernetes.io/) cluster.
 
