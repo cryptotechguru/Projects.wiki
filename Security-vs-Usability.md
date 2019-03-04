@@ -11,3 +11,5 @@ Kinds of evidence that can increase the system's authentication confidence inclu
 Obviously each layer of added security reduces usability because it requires more effort from the user or restricts the flexibility of the use cases.
  
 ![tradeoff](https://i.imgur.com/uj9vKUs.png)
+
+There is no "right" answer here, just a cost associated with a given preference represented by the shade of grey (lighter is has lower costs, darker has higher costs, but black is unattainable no matter the cost).
