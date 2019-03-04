@@ -7,5 +7,7 @@ Kinds of evidence that can increase the system's authentication confidence inclu
 * control of email
 * 2FA and [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
 * login from known IP address
+
+Obviously each layer of added security reduces usability because it requires more effort from the user or restricts the flexibility of the use cases.
  
 ![tradeoff](https://i.imgur.com/uj9vKUs.png)
