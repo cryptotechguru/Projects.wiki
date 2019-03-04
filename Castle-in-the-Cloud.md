@@ -66,7 +66,7 @@ The AlterEgo service is a social mediator. You can create any number of virtual 
 
 ## Email
 
-Integrated with KeyMaster via AlterEgo, the Email service can be run stand-alone or integrate with external email services like Gmail through adapters.
+Integrated with KeyMaster via AlterEgo, the Email service can be run stand-alone or sync with external email services like Gmail through adapters to import and backup all your electronic correspondence.
 
 # Use Cases
 
