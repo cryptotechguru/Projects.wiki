@@ -62,7 +62,7 @@ Additionally it may be integrated with the GateKeeper so that shared links may r
 
 ## AlterEgo
 
-The AlterEgo service is a social mediator. You can create any number of virtual identities such as separate ones for work, gaming and family. When you login into a social media platform such as [facebook]() or [twitter]() through AlterEgo it will mediate all interactions, log all events, backup all posts, and protect your privacy.
+The AlterEgo service is a social mediator. You can create any number of virtual identities such as separate ones for work, gaming and family. When you login into a social media platform such as [facebook]() or [twitter]() through AlterEgo it will mediate all interactions, log all events, backup all posts, and protect your privacy. All passwords for external platforms are secured in KeyMaster's vault.
 
 # Related Projects
 
