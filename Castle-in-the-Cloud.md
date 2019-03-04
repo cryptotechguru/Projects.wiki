@@ -68,6 +68,8 @@ The AlterEgo service is a social mediator. You can create any number of virtual 
 
 Integrated with KeyMaster via AlterEgo, the Email service can be run stand-alone or sync with external email services like Gmail through adapters to import and backup all your electronic correspondence.
 
+Email may also integrate with other Castle services such as creating a new ExoCortex note by sending email, or voting on a Nomicon issue by responding to a special email, or logging into a social media account by following a link sent via email, etc.
+
 # Use Cases
 
 ## Project Governance
