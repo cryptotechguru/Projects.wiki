@@ -83,11 +83,19 @@ At any given time the current state of the project is accessible in its generate
 
 When a new project is created, the original Castle is the sole owner.
 At the time of creation the owner may specify an equity blockchain (such as [[OCEAN]]) to track ownership and archive records related to the project, most importantly the HEAD commits of the published branches which define the current state of the project.
+
 Solo projects may find Meridion useful but the real value proposition comes in when others are invited to collaborate on the project.
 For this example imagine that six other Castles (representing individuals or organizations) are invited to join the project as directors to help guide the project to profitability:
 
 ![castles](https://i.imgur.com/M41DMQE.png)
 
+Issuing shares in the project is analogous to issuing shares in a company. 
+The original owner of the project decides how many shares to issue and these are created on the specified equity blockchain (through an adapter since different blockchains will publish different APIs for similar tasks).
+Meridion will keep an owners list updated in the project web site, displaying the shares owned next to each Castle's flag.
+The project site may be kept private or shared with selected groups or published.
+
+Voting on proposals will be managed via Proof-of-Stake (PoS) or eventually Proof-of-Proxy (PoP). 
+Results of votes (typically only commit hashes) will archived on the blockchain for posterity and auditability.
 
 ## Sovereign Household
 
