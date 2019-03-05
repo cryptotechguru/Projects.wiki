@@ -74,6 +74,16 @@ Email may also integrate with other Castle services such as creating a new ExoCo
 
 ## Project Governance
 
+The initial use case for Castles is to enable distributed secure project governance via Meridion.
+A project is a special hierarchical git repo composed of a Nomicon game and optionally but usually one or more code repos.
+The game specifies the project's policies, goals, requirements and design in a set of source files that are used as input to a state website generator.
+Any changes to the project are submitted as proposals, reviewed by the stakeholders, iterated on to incorporate feedback and ultimately merged to the project (just like the [git workflow](https://guides.github.com/introduction/flow/) for software development) according to the rules of the game.
+All aspects of the project, including the rules themselves, are codified in the project and therefore amenable to same process of specification, development, debugging and review.
+
+![castles](https://i.imgur.com/M41DMQE.png)
+
+
+
 ## Sovereign Household
 
 ## DAOs and DACs
