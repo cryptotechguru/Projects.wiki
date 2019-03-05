@@ -95,6 +95,8 @@ Meridion will keep an owners list updated in the project web site, displaying th
 The project site may be kept private or shared with selected groups or published.
 
 Voting on proposals will be managed via Proof-of-Stake (PoS) or eventually Proof-of-Proxy (PoP). 
+When a new proposal is published all Castles will be notified automatically and the proposal will be copied to each Castle's Compository where it can be reviewed and evaluated.
+Votes will be signed by the local KeyMaster and submitted back to the proposal's origin.
 Results of votes (typically only commit hashes) will archived on the blockchain for posterity and auditability.
 
 ## Sovereign Household
