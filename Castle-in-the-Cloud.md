@@ -76,12 +76,17 @@ Email may also integrate with other Castle services such as creating a new ExoCo
 
 The initial use case for Castles is to enable distributed secure project governance via Meridion.
 A project is a special hierarchical git repo composed of a Nomicon game and optionally but usually one or more code repos.
-The game specifies the project's policies, goals, requirements and design in a set of source files that are used as input to a state website generator.
+The game specifies the project's policies, goals, requirements and design in a set of source files that are used as input to a static website generator.
 Any changes to the project are submitted as proposals, reviewed by the stakeholders, iterated on to incorporate feedback and ultimately merged to the project (just like the [git workflow](https://guides.github.com/introduction/flow/) for software development) according to the rules of the game.
 All aspects of the project, including the rules themselves, are codified in the project and therefore amenable to same process of specification, development, debugging and review.
+At any given time the current state of the project is accessible in its generated web site.
+
+When a new project is created, the original Castle is the sole owner.
+At the time of creation the owner may specify an equity blockchain (such as [[OCEAN]]) to track ownership and archive records related to the project, most importantly the HEAD commits of the published branches which define the current state of the project.
+Solo projects may find Meridion useful but the real value proposition comes in when others are invited to collaborate on the project.
+For this example imagine that six other Castles (representing individuals or organizations) are invited to join the project as directors to help guide the project to profitability:
 
 ![castles](https://i.imgur.com/M41DMQE.png)
-
 
 
 ## Sovereign Household
