@@ -12,4 +12,4 @@ Obviously each layer of added security reduces usability because it requires mor
  
 ![tradeoff](https://i.imgur.com/olq3xz7.png)
 
-There is no "right" answer here, just a cost associated with a given preference represented by the shade of grey (lighter is has lower costs, darker has higher costs, but black is unattainable no matter the cost).
+There is no "right" answer here, just a cost associated with a given preference represented by the shade of grey (lighter has lower costs, darker has higher costs, but black is unattainable no matter the cost).
