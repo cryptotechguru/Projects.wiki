@@ -84,4 +84,6 @@ Email may also integrate with other Castle services such as creating a new ExoCo
 
 * [Open Index Protocol](https://oip.wiki/Main_Page)
 * [Solid](https://solid.inrupt.com/)
-* Casa "Keep your digital castle secure"
+* [Casa](https://keys.casa/) "Keep your digital castle secure"
+* [urbit](https://urbit.org/) "A personal server built from scratch"
+* [sandstorm](https://sandstorm.io/) "an open source platform for self-hosting web apps"
