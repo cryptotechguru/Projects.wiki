@@ -101,6 +101,14 @@ Results of votes (typically only commit hashes) will archived on the blockchain 
 
 ## Sovereign Household
 
+Security is a hard problem, really hard because it never-ending arms race between the opposing sides.
+Even security professionals find it difficult to keep their private keys private, safe and accessible.
+The vast majority of people online don't have the knowledge or skills so they outsource to private companies like Facebook and Google at the expense of their privacy. The users are the product, not the customers.
+
+This is why Tim Berners-Lee, inventor of the world wide web is [on a mission](https://phys.org/news/2019-03-years-berners-lee-mission-internet-ills.html) to fix the problems of online abuse, misinformation and data protection that were not envisioned when the system was created decades earlier. 
+His idea is a new platform called [Solid](https://solid.mit.edu/) (for SOcial Linked Data) and his new company [Inrupt](https://solid.inrupt.com/) provides PODs (Personal Online Datastore) for consumers. 
+Castles can implement the [Solid specifications](https://github.com/solid/solid-spec) in order to become a kind of POD and join Berner-Lee's vision. 
+
 ## DAOs and DACs
 
 https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/
