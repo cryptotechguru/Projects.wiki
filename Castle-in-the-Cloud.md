@@ -119,7 +119,7 @@ The great irony of modern capitalism is that companies compete in a market but i
 Historically markets replaced feudal systems for a reason, the competition benefits the customer over the producer and the point of economic activity is value creation, not rent-seeking, at least ideally.
 
 Imagine instead if every team within a company had its own Castle and traded with other teams, exchanging deliverables and services for crypto-tokens in an intra-corporate economy.
-With (skin in the game)[https://medium.com/incerto/what-do-i-mean-by-skin-in-the-game-my-own-version-cc858dc73260] decisions become less about politics, optics, and posturing and more about rational tradeoffs, honest negotiations, and value creation.
+When the stakeholders have [skin in the game](https://medium.com/incerto/what-do-i-mean-by-skin-in-the-game-my-own-version-cc858dc73260), decisions become less about politics, optics, and posturing and more about rational trade-offs, honest negotiations, and value creation.
 
 # Related Projects
 
