@@ -103,7 +103,12 @@ Results of votes (typically only commit hashes) will archived on the blockchain 
 
 ## DAOs and DACs
 
+https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/
+
 ## Intra-corporate Economy
+
+The great irony of modern capitalism is that companies compete in a market but internally they look a lot more like a feudal system with a hierarchy of modern-day aristocrats (management) using office politics to fight over turf and power.
+Historically markets replaced feudal systems for a reason, the competition benefits the customer over the producer and the point of economic activity is value creation, not rent-seeking, at least ideally.
 
 # Related Projects
 
