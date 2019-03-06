@@ -111,7 +111,9 @@ Castles can implement the [Solid specifications](https://github.com/solid/solid-
 
 ## DAOs and DACs
 
-https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/
+Future companies will not be corporations (entities of the State), rather they will be self-sovereign firms operating in [Cyberspace](https://www.eff.org/cyberspace-independence) flying under the flag of [Ulex](https://medium.com/chainrift-research/ulex-an-open-source-legal-system-6a05481b686f) or a value-oriented Consortium or any number of voluntary alliances. 
+
+The [Aragon Project](https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/)
 
 ## Intra-corporate Economy
 
