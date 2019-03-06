@@ -113,7 +113,10 @@ Castles can implement the [Solid specifications](https://github.com/solid/solid-
 
 Future companies will not be corporations (entities of the State), rather they will be self-sovereign firms operating in [Cyberspace](https://www.eff.org/cyberspace-independence) flying under the flag of [Ulex](https://medium.com/chainrift-research/ulex-an-open-source-legal-system-6a05481b686f) or a value-oriented Consortium or any number of voluntary alliances. 
 
-The [Aragon Project](https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/)
+The [Aragon Project](https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/) has a consistent vision (and a very nice UI) built on [Ethereum](https://www.ethereum.org). 
+Meridion projects will provide a similar suite of services but intended to be blockchain-agnostic (any blockchain that supports equities, securities or [NFTs]() such as [[OCEAN]] should be usable through custom adapters).
+One significant difference that is anticipated is that smart contracts will be executed locally with only the results posted to the blockchain rather than executing smart contracts on the blockchain. 
+Implications of this architectural difference areTBD.
 
 ## Intra-corporate Economy
 
