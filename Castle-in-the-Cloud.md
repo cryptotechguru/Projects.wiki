@@ -118,6 +118,9 @@ https://blog.aragon.org/introducing-aragon-unstoppable-companies-58c1fd2d00ce/
 The great irony of modern capitalism is that companies compete in a market but internally they look a lot more like a feudal system with a hierarchy of modern-day aristocrats (management) using office politics to fight over turf and power.
 Historically markets replaced feudal systems for a reason, the competition benefits the customer over the producer and the point of economic activity is value creation, not rent-seeking, at least ideally.
 
+Imagine instead if every team within a company had its own Castle and traded with other teams, exchanging deliverables and services for crypto-tokens in an intra-corporate economy.
+With (skin in the game)[https://medium.com/incerto/what-do-i-mean-by-skin-in-the-game-my-own-version-cc858dc73260] decisions become less about politics, optics, and posturing and more about rational tradeoffs, honest negotiations, and value creation.
+
 # Related Projects
 
 * [Open Index Protocol](https://oip.wiki/Main_Page)
