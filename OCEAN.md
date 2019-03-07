@@ -22,6 +22,7 @@ Almost everywhere SHA-256 hashing was used was replaced by SHA-3:
 * network message checksum
 * signature cache
 * RPC auth
+* segwit (witness root)
 
 There are two exceptions to the rule for backwards compatibility:
 * Base58Check (legacy address format)
