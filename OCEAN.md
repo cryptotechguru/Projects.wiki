@@ -7,8 +7,20 @@ The codebase is forked from [Bitcoin 0.16.3](https://github.com/bitcoin/bitcoin/
 Besides the rebranding, OCEAN implemented three major modifications to Bitcoin:
 * The block subsidy follows a logistic curve rather than exponential decay (halving)
 * The difficulty adjustment algorithm was replace with Dark Gravity Wave
-* Everywhere double SHA-256 hashing was used was replaced by (single) [SHA-3](https://en.wikipedia.org/wiki/SHA-3) hashing (which is not identical to Keccak)
-  * block hash
-  * transaction ID
-  * script hashing
-  * Merkle tree
+* SHA-256 was replaced by [SHA-3](https://en.wikipedia.org/wiki/SHA-3)
+
+## SHA-3
+
+Some other coins such as [Maxcoin]() claim to implement SHA-3 but they actually use the Keccak-256 hash which is not identical. Keccak was chosen as the official successor for SHA-256 after being a finalist and finally winning a 5 year long international competition run by the National Institute of Standards and Technology (NIST) but there was a [minor change](https://crypto.stackexchange.com/questions/15727/what-are-the-key-differences-between-the-draft-sha-3-standard-and-the-keccak-sub) made to the draft standard. The upshot is that miners that support Keccak will not work for SHA-3.
+
+Almost everywhere double SHA-256 hashing was used was replaced by (single) SHA-3 hashing: 
+* block hash
+* transaction ID
+* script hashing
+* Merkle tree
+* network message checksum
+
+There are two exceptions to the rule for backwards compatibility:
+* Base58Check (legacy address format)
+* TOR protocol checksum (external standard)
+ 
