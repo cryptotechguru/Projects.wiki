@@ -2,7 +2,7 @@
 
 [OCEAN](https://github.com/project-ocean) stands for Open Crypto Equity Assets Network, a new blockchain forked from Equibit.
 
-The codebase is forked from [Bitcoin 0.16.3](https://github.com/bitcoin/bitcoin/releases/tag/v0.16.3). Like Equibit this blockchain has a different genesis block which makes it an alt-coin rather than a bitcoin blockchain fork like [BCH](https://www.bitcoincash.org/) and [BSV](https://bitcoinsv.io/).
+The codebase is forked from [Bitcoin 0.16.3](https://github.com/bitcoin/bitcoin/releases/tag/v0.16.3). Like Equibit this blockchain has a different genesis block which makes it an alt-coin rather than a hard fork of bitcoin like [BCH](https://www.bitcoincash.org/) and [BSV](https://bitcoinsv.io/).
 
 Besides the rebranding, OCEAN implemented three major modifications to Bitcoin:
 * The block subsidy follows a logistic curve rather than exponential decay (halving)
