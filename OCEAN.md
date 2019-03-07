@@ -17,8 +17,11 @@ Almost everywhere SHA-256 hashing was used was replaced by SHA-3:
 * block hash
 * transaction ID
 * script hashing
+* `OP_HASH160` and `OP_HASH256` op codes
 * Merkle tree
 * network message checksum
+* signature cache
+* RPC auth
 
 There are two exceptions to the rule for backwards compatibility:
 * Base58Check (legacy address format)
