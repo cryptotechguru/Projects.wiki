@@ -11,14 +11,14 @@ Besides the rebranding, OCEAN implemented three major modifications to Bitcoin:
 
 ## SHA-3
 
-Some other coins such as [Maxcoin](https://maxcoinproject.org/) claim to implement SHA-3 but they actually use the Keccak-256 hash which is not identical. Keccak was chosen as the official successor for SHA-256 after being a finalist and finally winning a 5 year long international competition run by the National Institute of Standards and Technology (NIST) but there was a [minor change](https://crypto.stackexchange.com/questions/15727/what-are-the-key-differences-between-the-draft-sha-3-standard-and-the-keccak-sub) made to the draft standard. The upshot is that miners that support Keccak will not work for SHA-3.
+Some other coins such as [Maxcoin](https://maxcoinproject.org/) claim to implement SHA-3 but they actually use the Keccak-256 hash which is not identical. Keccak was chosen as the official successor for SHA-256 after being a finalist and finally winning a 5 year long international competition run by the National Institute of Standards and Technology (NIST) but there was a [minor change](https://crypto.stackexchange.com/questions/15727/what-are-the-key-differences-between-the-draft-sha-3-standard-and-the-keccak-sub) made to the draft standard. The upshot is that miners that support Keccak will not work for SHA-3. Currently only the [bfgminer](https://github.com/project-ocean/bfgminer-sha3) adapted for SHA-3 can be uesd to mine blocks.
 
 Almost everywhere SHA-256 hashing was used was replaced by SHA-3: 
 * block hash
 * transaction ID
 * script hashing
 * `OP_HASH160` and `OP_HASH256` op codes
-* Merkle tree
+* Merkle trees
 * network message checksum
 * signature cache
 * RPC auth
