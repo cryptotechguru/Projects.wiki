@@ -1,5 +1,3 @@
-Welcome to the CryptoTech-Game wiki!
-
 Notes on current projects:
 * [OCEAN](OCEAN)
 * [Meridion](Meridion)
