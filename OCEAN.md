@@ -62,13 +62,6 @@ We should merge the statoshi mods into the master branch and run an official sta
 The core node software inherits a fully functional wallet that is accessible via the command line and RPC calls.
 To gain wider adoption we will need a GUI wallet, or to integrate with existing GUI wallets.
  
-## Securities
-
-OCEAN is intended to be an equity blockchain, enabling this issuance and distributed trading of security tokens.
-Recognizing that the mainstream financial securities industry will take some time before a blockchain is trusted with corporate financial instruments we believe it will be essential to demonstrate real use cases in other domains.
-The [[Meridion]] governance system provides a salient example by issuing shares in projects rather than companies.
-Once the basic API for issuing and trading shares is in place it will be feasible to expand into other kinds of non-fungible tokens.
-
 ##  Difficulty Control System
 
 It may be possible to improve on the Dark Gravity Wave difficulty re-targeting algorithm by applying control system theory, specifically a discrete [PID](https://en.wikipedia.org/wiki/PID_controller) controller calibrated to optimize dynamic response metrics.
@@ -76,3 +69,10 @@ It may be possible to improve on the Dark Gravity Wave difficulty re-targeting a
 ## Sinusoidal Block Subsidy Schedule
 
 If we decide to make a clean reboot of the blockchain without the burden of a pre-mine it would be a good opportunity to revisit the subsidy schedule algorithm. A sinusoidal has all the advantages of the logistic curve with some additional nice properties related to the integral (total supply cap).
+
+## Securities
+
+OCEAN is intended to be an equity blockchain, enabling this issuance and distributed trading of security tokens.
+Recognizing that the mainstream financial securities industry will take some time before a blockchain is trusted with corporate financial instruments we believe it will be essential to demonstrate real use cases in other domains.
+The [[Meridion]] governance system provides a salient example by issuing shares in projects rather than companies.
+Once the basic API for issuing and trading shares is in place it will be feasible to expand into other kinds of non-fungible tokens.
