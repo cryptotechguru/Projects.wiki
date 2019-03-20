@@ -31,6 +31,12 @@ There are two exceptions to the rule for backwards compatibility:
 
 # Futures
 
+## Rebranding
+
+As a pre-requisite to the rest of the projects listed under Futures we should consider rebranding.
+OCEAN is probably not the best name because of possible brand confusion with the [Ocean Protocol](https://oceanprotocol.com/).
+We don't even need to decide on a permanent name in the short term, but we should at least do the work to make rebranding easier, which technically means refactoring the code so that the new name is specified in a minimal number of places.
+
 ## Block Explorer
 
 In the final few weeks of development Equibit [forked](https://github.com/Equibit/explorer) the [inquidus block explorer](https://github.com/iquidus/explorer) and customized the branding:
