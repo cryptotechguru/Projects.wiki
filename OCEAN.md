@@ -31,6 +31,17 @@ There are two exceptions to the rule for backwards compatibility:
 
 # Futures
 
+## Block Explorer
+
+## Stats Site
+
+Alpha-tester Jorgeminator is running a customized version of Equibit node that integrates [Jameson Lopp](https://twitter.com/lopp)'s [statoshi](https://statoshi.info/) mods. 
+He runs a [Grafana](http://docs.grafana.org/) site that uses these mods to generate essential blockchain stats in a very readable format:
+
+![statsy](https://i.imgur.com/jWGSHD1.png)
+
+We should merge the statoshi mods into the master branch and run an official stats site.
+
 ## Wallet
 
 The core node software inherits a fully functional wallet that is accessible via the command line and RPC calls.
