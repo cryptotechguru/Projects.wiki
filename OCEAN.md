@@ -33,6 +33,15 @@ There are two exceptions to the rule for backwards compatibility:
 
 ## Block Explorer
 
+In the final few weeks of development Equibit [forked](https://github.com/Equibit/explorer) the [inquidus block explorer](https://github.com/iquidus/explorer) and customized the branding:
+
+![inquidus](https://i.imgur.com/a91wif6.png)
+
+A version was running against testnet but was never finished (it does not yet display transactions).
+
+We could rebrand again and fix the remaining bugs, or a better solution might be to fork the new [esplora](https://github.com/Blockstream/esplora) block explorer from [Blockstream](https://blockstream.info/).
+
+
 ## Stats Site
 
 Alpha-tester Jorgeminator is running a customized version of Equibit node that integrates [Jameson Lopp](https://twitter.com/lopp)'s [statoshi](https://statoshi.info/) mods. 
