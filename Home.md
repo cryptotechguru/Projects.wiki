@@ -2,7 +2,7 @@
 
 #### We build **Community Technology.**
 
->**Community Technology:** *[kuh-myoo-ni-tee tek-nol-uh-jee]* noun, plural tech·nol·o·gies; Open source communication and collaboration solution that promotes social scalability.
+>**Community Technology:** noun, plural tech·nol·o·gies; Open source communication and collaboration solution that promotes social scalability.
 
 Another way to put it: The projects below represent the technologies we wish we had in order to build the open community technology we wish we had.
 
