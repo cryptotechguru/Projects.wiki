@@ -41,7 +41,7 @@ The Meridion service implements a UI to any number of [[Nomicon]] games. Each ga
 
 The Compository will contain an initial Nomicon to govern the self-sovereign Castle.
 
-## OCEAN
+## Tesseract
 
 [[OCEAN]] is an equity-enabled blockchain forked from Equibit. 
 
