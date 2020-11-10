@@ -43,7 +43,7 @@ The Compository will contain an initial Nomicon to govern the self-sovereign Cas
 
 ## Tesseract
 
-[[OCEAN]] is an equity-enabled blockchain forked from Equibit. 
+[[Tesseract]] is an equity-enabled blockchain forked from Equibit. 
 
 ## Blockchain nodes
 
