@@ -4,15 +4,15 @@
 
 The codebase is forked from [Bitcoin 0.16.3](https://github.com/bitcoin/bitcoin/releases/tag/v0.16.3). Like Equibit this blockchain has a different genesis block which makes it an alt-coin rather than a hard fork of bitcoin like [BCH](https://www.bitcoincash.org/) and [BSV](https://bitcoinsv.io/).
 
-Besides the rebranding, OCEAN implemented some major modifications to Bitcoin:
+Besides the rebranding, Tesseract implemented some major modifications to Bitcoin:
 * The block subsidy follows a logistic (sigmoidal) curve rather than exponential decay (halving)
-* The difficulty re-targeting algorithm was replace with [Dark Gravity Wave](https://coinguides.org/dark-gravity-wave/)
+* The difficulty re-targeting algorithm was replaced with [Dark Gravity Wave](https://coinguides.org/dark-gravity-wave/)
 * SHA-256 hash was replaced by [SHA-3](https://en.wikipedia.org/wiki/SHA-3)
 * A pre-mine of approximately 1.3 million coins increases the cap to about 22 million coins total
 
 ## SHA-3
 
-Some other coins such as [Maxcoin](https://maxcoinproject.org/) claim to implement SHA-3 but they actually use the Keccak-256 hash which is not identical. Keccak was chosen as the official successor for SHA-256 after being a finalist and finally winning a 5 year long international competition run by the National Institute of Standards and Technology (NIST) but there was a [minor change](https://crypto.stackexchange.com/questions/15727/what-are-the-key-differences-between-the-draft-sha-3-standard-and-the-keccak-sub) made to the draft standard. The upshot is that miners that support Keccak will not work for SHA-3. Currently only the [bfgminer](https://github.com/project-ocean/bfgminer-sha3) adapted for SHA-3 can be uesd to mine blocks.
+Some other coins such as [Maxcoin](https://maxcoinproject.org/) claim to implement SHA-3 but they actually use the Keccak-256 hash which is not identical. Keccak was chosen as the official successor for SHA-256 after being a finalist and finally winning a 5 year long international competition run by the National Institute of Standards and Technology (NIST) but there was a [minor change](https://crypto.stackexchange.com/questions/15727/what-are-the-key-differences-between-the-draft-sha-3-standard-and-the-keccak-sub) made to the draft standard. The upshot is that miners that support Keccak will not work for SHA-3. Currently only the [bfgminer](https://github.com/cryptotechguru/bfgminer-sha3) adapted for SHA-3 can be used to mine blocks.
 
 Almost everywhere SHA-256 hashing was used was replaced by SHA-3: 
 * block hash
@@ -30,12 +30,6 @@ There are two exceptions to the rule for backwards compatibility:
 * TOR protocol checksum (external standard)
 
 # Futures
-
-## Rebranding
-
-As a pre-requisite to the rest of the projects listed under Futures we should consider rebranding.
-OCEAN is probably not the best name because of possible brand confusion with the [Ocean Protocol](https://oceanprotocol.com/).
-We don't even need to decide on a permanent name in the short term, but we should at least do the work to make rebranding easier, which technically means refactoring the code so that the new name is specified in a minimal number of places.
 
 ## Block Explorer
 
